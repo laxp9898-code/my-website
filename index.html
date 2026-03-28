@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Product Vision | Portfolio</title>
+    <!-- Classic Typography: Playfair Display & Montserrat -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #F9F7F2;
+            --text-color: #1A1A1A;
+            --accent-color: #8C7851;
+            --card-bg: #FFFFFF;
+            --border-color: #EAE7E0;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            font-family: 'Montserrat', sans-serif;
+            line-height: 1.6;
+        }
+
+        /* --- Header --- */
+        header {
+            padding: 2rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--text-color);
+            margin-left: 2rem;
+            font-size: 0.9rem;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--accent-color);
+        }
+
+        /* --- Hero Section --- */
+        .hero {
+            text-align: center;
+            padding: 5rem 10%;
+        }
+
+        .hero h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin: 0 auto;
+            color: #555;
+        }
+
+        /* --- Portfolio Grid --- */
+        .gallery {
+            padding: 2rem 5% 5rem;
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 2.5rem;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            transition: transform 0.4s ease;
+            overflow: hidden;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 450px; /* Specific for poster layouts */
+            object-fit: cover;
+            display: block;
+        }
+
+        .card-info {
+            padding: 1.5rem;
+        }
+
+        .card-info h3 {
+            font-family: 'Playfair Display', serif;
+            margin-bottom: 0.5rem;
+        }
+
+        .card-info .tag {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            color: var(--accent-color);
+            letter-spacing: 1px;
+            margin-bottom: 0.5rem;
+            display: block;
+        }
+
+        .card-info p {
+            font-size: 0.85rem;
+            color: #666;
+            font-style: italic;
+        }
+
+        /* --- Footer --- */
+        footer {
+            text-align: center;
+            padding: 4rem;
+            border-top: 1px solid var(--border-color);
+            background-color: #fff;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h2 { font-size: 2.5rem; }
+            .gallery { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>AI.Aesthetic</h1>
+        <nav>
+            <a href="#">Work</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Synthetic Vision</h2>
+        <p>A collection of AI-generated product imagery and high-end advertising posters, blending classical composition with modern technology.</p>
+    </section>
+
+    <main class="gallery">
+        <!-- Project 1 -->
+        <article class="card">
+            <img src="https://via.placeholder.com/600x800" alt="AI Product Image">
+            <div class="card-info">
+                <span class="tag">Luxury Fragrance</span>
+                <h3>Lumière Noire</h3>
+                <p>Generated using Midjourney v6. Prompt: "Minimalist perfume bottle on a marble slab, cinematic lighting, gold accents."</p>
+            </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="card">
+            <img src="https://via.placeholder.com/600x800" alt="AI Product Image">
+            <div class="card-info">
+                <span class="tag">Industrial Design</span>
+                <h3>The Onyx Watch</h3>
+                <p>Focus on texture and reflection. Prompt: "Close up of a matte black luxury watch, water droplets, deep shadows."</p>
+            </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="card">
+            <img src="https://via.placeholder.com/600x800" alt="AI Product Image">
+            <div class="card-info">
+                <span class="tag">Editorial Poster</span>
+                <h3>Botanic Skincare</h3>
+                <p>Poster layout. Prompt: "High-end skincare serum bottle surrounded by floating eucalyptus leaves, soft studio lighting."</p>
+            </div>
+        </article>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 AI.Aesthetic Portfolio | Created with Classic Design Principles</p>
+    </footer>
+
+</body>
+</html>
